@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "659187754434",
+    "project_id": "lab7-izzati",
+    "storage_bucket": "lab7-izzati.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:659187754434:android:9a744a387e0bfe9d57225b",
+        "android_client_info": {
+          "package_name": "com.example.lab7_izzati"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD1trhi83e8ESl15enofQly5c8DMCIqIBs"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
